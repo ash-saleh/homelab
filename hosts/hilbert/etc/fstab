@@ -1,0 +1,4 @@
+proc            /proc           proc    defaults          0       0
+PARTUUID=cee58f58-01  /boot/firmware  vfat    defaults          0       2
+PARTUUID=cee58f58-02  /               ext4    defaults,noatime  0       1
+UUID=d008dd65-a12a-4792-9f3b-8abd5fa6101a /srv/array btrfs noatime,nofail 0 0
