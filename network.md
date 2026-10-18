@@ -28,5 +28,4 @@
  
 The laptop and phone stay on DHCP. They reach the Pi over SSH, which the production block doesn't restrict.
  
-Claude finished the response
 

@@ -1,0 +1,19 @@
+#cloud-config
+
+hostname: hilbert
+manage_etc_hosts: true
+timezone: Europe/London
+keyboard:
+  layout: gb
+enable_ssh: true
+ssh_pwauth: false
+
+users:
+  - name: a
+    groups: sudo,adm,video
+    shell: /bin/bash
+    lock_passwd: false
+    passwd: '' #login_password_hash in secrets/hilbert.yaml
+    ssh_authorized_keys: 
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKOpMlXJg+NN35x6dBKqQKaikY9f4ulD2M4ciu8vx0ni thinkpad
+
