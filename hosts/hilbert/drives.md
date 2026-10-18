@@ -5,8 +5,8 @@ Four Samsung 870 EVO SSDs on the Radxa Penta SATA HAT, in one btrfs RAID1 array.
 | Slot | Port | Label | Serial | Size | Firmware | SMART baseline | Notes |
 |---|---|---|---|---|---|---|---|
 | 1 | `ata-1` | 254X | S75CNX0Y120254X | 1TB | SVT03B6Q | [smart-254X.txt](smart-baseline/smart-254X.txt) | |
-| 2 | `ata-2` | 802J | S6PYNL0Y402802J | 500GB | SVT02B6Q | [smart-802J.txt](smart-baseline/smart-802J.txt) | The slot's activity light is dead |
-| 3 | `ata-3` | 803D | S6PYNL0Y402803D | 500GB | SVT02B6Q | [smart-803D.txt](smart-baseline/smart-803D.txt) | |
+| 2 | `ata-2` | 802J | S6PYNL0Y402802J | 500GB | SVT02B6Q | [smart-500gb-802J.txt](smart-baseline/smart-802J.txt) | The slot's activity light is dead |
+| 3 | `ata-3` | 803D | S6PYNL0Y402803D | 500GB | SVT02B6Q | [smart--500gb-803D.txt](smart-baseline/smart-803D.txt) | |
 | 4 | `ata-4` | 232T | S74ZNX0XA02232T | 1TB | SVT03B6Q | [smart-232T.txt](smart-baseline/smart-232T.txt) | |
 
 ## Names

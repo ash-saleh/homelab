@@ -58,3 +58,13 @@ The X250 lives at a trusted person's home in another building, a few kilometres 
 - The age secret key is backed up outside the homelab, because nothing in `secrets/` can be read without it.
 How it all works is in [secrets.md](secrets.md).
 
+2026-10-18
+
+## Array
+
+- Mount the whole array at /srv/array. One line in fstab and /mnt is for temporary mounts
+- Every subvolvume is a direct child of the top level /srv/array/nextcloud and /srv/array/postgress, for example
+- snapshots subvolume next to the others
+- RAID1 for both data and metadata and mounted with noatime otherwise a time is recorded every time a filed is read, i.e. a write on every read.
+- Compression off. Most things going here are already compressed
+
