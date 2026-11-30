@@ -1,0 +1,6 @@
+[Unit]
+Description=Send failure notification for %i
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/curl --config /etc/homelab/ntfy.conf --fail --silent --show-error --max-time 15 --output /dev/null --data "Hilbert: %i failed"

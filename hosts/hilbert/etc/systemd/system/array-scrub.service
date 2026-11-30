@@ -3,6 +3,7 @@
 Description=btrfs automated scrubbing
 RequiresMountsFor=/srv/array
 AssertPathIsMountPoint=/srv/array
+OnFailure=notify@%n.service
 
 [Service]
 Type=oneshot
