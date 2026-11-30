@@ -1,0 +1,10 @@
+[Unit]
+Description=btrfs automated scrubbing
+
+[Timer]
+OnCalendar=monthly
+AccuracySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

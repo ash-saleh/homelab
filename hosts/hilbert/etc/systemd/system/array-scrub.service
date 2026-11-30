@@ -1,0 +1,9 @@
+### 
+[Unit]
+Description=btrfs automated scrubbing
+RequiresMountsFor=/srv/array
+AssertPathIsMountPoint=/srv/array
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/btrfs scrub start -B /srv/array
